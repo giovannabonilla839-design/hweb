@@ -15,7 +15,12 @@ body {
 }
 
 
-/* estilos de enlace */
+/* estilos de enlace - Ejercicio 2 (pasos 4, 5 y 6) */
+a {
+    text-decoration: none;
+    border-bottom: 1px dotted;
+    padding-bottom: 0.1em;
+}
 a:link {
     color: #C00;
 }
@@ -74,12 +79,13 @@ a:active {
     color:#F00;
 }
 
-/* estilos para la sección de productos */
+/* estilos para la sección de productos - Ejercicio 1.1, Ejercicio 2.1 y Ejercicio 2.3 */
 
 #products {
     background-color: #FFF;
     line-height: 1.5em;
     padding: 1em;
+    border: 3px double #FFBC53;
 }
 #products h2 {
     font-size: 1.2em;
@@ -91,15 +97,21 @@ a:active {
     font-size: 1em;
     text-transform: uppercase;
     color: #F26521;
+    border-top: 1px solid;
+    border-left: 3px solid;
+    padding-left: 1em;
 }
 
-/* estilos para el cuadro de testimonios */
+/* estilos para el cuadro de testimonios - Ejercicio 1.2 y Ejercicio 2.2 */
 
 #testimonials {
     background: #FFBC53 url(images/ex-circle-corner.gif) no-repeat left top;
     font-size: .875em;
     line-height: 1.5;
     color: #633;
+    padding: 1em;
+    padding-left: 55px;
+    border-radius: 20px;
 }
 
 #testimonials h2 {
